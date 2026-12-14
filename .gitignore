@@ -1,0 +1,8 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.launch
+.settings/
+# Editor / OS
+.vscode/
+.DS_Store
